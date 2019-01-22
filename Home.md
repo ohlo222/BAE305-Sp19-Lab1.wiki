@@ -8,15 +8,22 @@ The goal of this lab was to compare the measured resistance, capacitance, voltag
 * Four different capacitors
 * Protoboard
 * Circuit wires
-* Four resistors with the following color codes:
- * Red Red Black Gold
- * Brown Black Red Gold
- * Yellow Purple Green Gold
- * Grey Red Black Gold
+* Four resistors with the following color codes: Red Red Black Gold, Brown Black Red Gold, Yellow Purple Green Gold and Grey Red Black Gold
 
 
 # Assembly Procedures
-1. 
+**Task 1: Measure and verify the resistance of various resistors**
+1. Using a resistor color code chart, determine the expected resistance for each resistor given making sure to include the tolerance.
+2. Calculate the maximum and minimum resistances for each by adding and subtracting the tolerance from the resistance value.
+3. Using the generic and Fluke DMM, measure and record the resistance of each resistor.
+
+**Task 2: Measure and verify the capacitance of various capacitors**
+1. Identify the capacitance of each capacitor by locating the value on the capacitor or using the code identified on the capacitor and a capacitor chart, include tolerance if given.
+2. Using the Fluke DMM and dedicated capacitance meter, measure and record the capacitance of each capacitor.
+
+**Task 3: Measure and verify the voltage output of the DCPS**
+1. Set up the D.C. Power Supply and have the Fluke DMM put on the D.C. voltage setting.
+2. 
 
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
