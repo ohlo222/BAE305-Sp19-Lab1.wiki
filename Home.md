@@ -51,7 +51,7 @@ The goal of this lab was to compare the measured resistance, capacitance, voltag
 The above 'Assembly Procedures' include the integration of the test equipment in order to get the results attached below.
 
 # Test Results
-![](file:///C:/Users/olivi/Downloads/new%20doc%202019-01-21%2022.58.30.pdf)
+![new doc 2019-01-21 22 58 30_1](https://user-images.githubusercontent.com/46691734/51512365-95338f80-1dd3-11e9-93bd-4323a7b466f8.jpg)
 
 # Discussion
 For each step, a question was included to compare the results of each task to the expected values. 
