@@ -36,13 +36,20 @@ The goal of this lab was to compare the measured resistance, capacitance, voltag
 * "Count Squares" on the oscilloscope screen- Count the number of squares spanning for each measurement and multiply them by the corresponding voltage (amplitude) or time (frequency). Make sure the frequency is recorded in Hz which can be converted from seconds with the following conversion: 1 Hz= 1/1s.
 * Using the moveable cursors on the oscilloscope- Hitting the 'cursor' setting on the oscilloscope, move both the first and second cursor either horizontally or vertically to calculate the frequency and amplitude respectively (the values are given on the right side of the screen).
 * Using the measurement features of the oscilloscope- Selecting the 'measure' feature on the oscilloscope, use the buttons on the right side of the screen to pick both 'pk-pk' and 'frequency'. Record the values displayed.
-* Generic DMM- Include the generic DMM in the circuit to measure the ampli
+* Generic DMM- Include the generic DMM in the circuit to measure the amplitude (using the D.C. voltage setting) and the frequency (by holding down the 'Hz' button usually located on the top of the device). Convert the output value from A.C. to D.C. by multiplying the value by 2*sqrt(2).
+* Fluke DMM- Repeat the steps followed for the generic DMM for the Fluke DMM.
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+* Fluke Digital Multimeter (DMM)
+* Generic Digital Multimeter
+* Oscilloscope
+* Function Generator
+* Direct Current Power Supply
+* Dedicated capacitance meter
+
 # Test Procedures
 How did you test the system to get your results
 # Test Results
-What are your results?
+![](file:///C:/Users/olivi/Downloads/new%20doc%202019-01-21%2022.58.30.pdf)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
