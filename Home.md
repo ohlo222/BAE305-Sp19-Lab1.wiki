@@ -9,10 +9,10 @@ The goal of this lab was to compare the measured resistance, capacitance, voltag
 * Protoboard
 * Circuit wires
 * Four resistors with the following color codes:
-* * Red Red Black Gold
-* * Brown Black Red Gold
-* * Yellow Purple Green Gold
-* * Grey Red Black Gold
+ * Red Red Black Gold
+ * Brown Black Red Gold
+ * Yellow Purple Green Gold
+ * Grey Red Black Gold
 
 
 # Assembly Procedures
