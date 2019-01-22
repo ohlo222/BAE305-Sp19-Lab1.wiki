@@ -48,8 +48,12 @@ The goal of this lab was to compare the measured resistance, capacitance, voltag
 * Dedicated capacitance meter
 
 # Test Procedures
-How did you test the system to get your results
+The above 'Assembly Procedures' include the integration of the test equipment in order to get the results attached below.
+
 # Test Results
 ![](file:///C:/Users/olivi/Downloads/new%20doc%202019-01-21%2022.58.30.pdf)
+
 # Discussion
+For each step, a question was included to compare the results of each task to the expected values. 
+
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
