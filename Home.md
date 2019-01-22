@@ -33,8 +33,10 @@ The goal of this lab was to compare the measured resistance, capacitance, voltag
 3. Set the function generator to produce a 2kHz sine wave.
 4. Have the Generic and Fluke DMM on hand for the final two tasks.
 5. Measure and record the values of the amplitude (peak to peak) and frequency for each of the following five tasks.
-*"Count Squares" on the oscilloscope screen- Count the number of squares spanning for each measurement and multiply them by the corresponding voltage (amplitude) or time (frequency). Make sure the frequency is recorded in Hz which can be converted from seconds with the following conversion: 1 Hz= 1/1s.
-
+* "Count Squares" on the oscilloscope screen- Count the number of squares spanning for each measurement and multiply them by the corresponding voltage (amplitude) or time (frequency). Make sure the frequency is recorded in Hz which can be converted from seconds with the following conversion: 1 Hz= 1/1s.
+* Using the moveable cursors on the oscilloscope- Hitting the 'cursor' setting on the oscilloscope, move both the first and second cursor either horizontally or vertically to calculate the frequency and amplitude respectively (the values are given on the right side of the screen).
+* Using the measurement features of the oscilloscope- Selecting the 'measure' feature on the oscilloscope, use the buttons on the right side of the screen to pick both 'pk-pk' and 'frequency'. Record the values displayed.
+* Generic DMM- Include the generic DMM in the circuit to measure the ampli
 
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
