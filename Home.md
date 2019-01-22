@@ -54,6 +54,8 @@ The above 'Assembly Procedures' include the integration of the test equipment in
 ![new doc 2019-01-21 22 58 30_1](https://user-images.githubusercontent.com/46691734/51512365-95338f80-1dd3-11e9-93bd-4323a7b466f8.jpg)
 
 # Discussion
+The purpose of this lab was to not only be introduce the equipment that will be used throughout the semester, but to also compare the results of the equipment to the known values of the elements being measured 
+
 For each step, a question was included to compare the results of each task to the expected values. 
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
