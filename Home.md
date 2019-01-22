@@ -23,7 +23,18 @@ The goal of this lab was to compare the measured resistance, capacitance, voltag
 
 **Task 3: Measure and verify the voltage output of the DCPS**
 1. Set up the D.C. Power Supply and have the Fluke DMM put on the D.C. voltage setting.
-2. 
+2. Flipping the dial to the V1 setting, set the DCPS to output 1.5 V, 7 V and 12 V (each value is shown on the screen and can be changed with the corresponding dial) while measuring each value with the FLuke DMM and recording the reading.
+3. Repeat step 2 with the DCPS adjusted to the V2 setting.
+4. Flip the dial to the 5V setting and measure and record the output from the Fluke DMM.
+
+**Task 4: Measure and verify the function generator output**
+1. Using the circuit wires, connect the protoboard to the function generator.
+2. For the first three tasks, connect the function generator to the oscilloscope.
+3. Set the function generator to produce a 2kHz sine wave.
+4. Have the Generic and Fluke DMM on hand for the final two tasks.
+5. Measure and record the values of the amplitude (peak to peak) and frequency for each of the following five tasks.
+*"Count Squares" on the oscilloscope screen- Count the number of squares spanning for each measurement and multiply them by the corresponding voltage (amplitude) or time (frequency). Make sure the frequency is recorded in Hz which can be converted from seconds with the following conversion: 1 Hz= 1/1s.
+
 
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
